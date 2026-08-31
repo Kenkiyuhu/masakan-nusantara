@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2a68f247305ae834da4c99457b41cf3c, type: 3}
+  m_Name: Rendang
+  m_EditorClassIdentifier: 
+  foodName: Rendang
+  foodImage: {fileID: 21300000, guid: 8bedea3b07e937644b9d3dc689cfa7cd, type: 3}
+  description: 'Makanan khas Indonesia dengan
+
+    daging sapi berbumbu rempah.Memberikan
+    heart tambahan
+
+'
+  price: 20

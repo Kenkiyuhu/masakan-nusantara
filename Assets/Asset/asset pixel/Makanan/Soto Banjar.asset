@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2a68f247305ae834da4c99457b41cf3c, type: 3}
+  m_Name: Soto Banjar
+  m_EditorClassIdentifier: 
+  foodName: Soto Banjar
+  foodImage: {fileID: 21300000, guid: e6d0841c288b2884da303c75ce5c5ba1, type: 3}
+  description: 'Makanan khas dari kalimantan yaitu banjarmasin.
+
+    memberikan lompatan
+    tinggi ketika memakannya'
+  price: 15
